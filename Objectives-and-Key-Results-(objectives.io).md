@@ -1,5 +1,6 @@
 Home Page: [http://www.objectives.io/](http://www.objectives.io/)
-# Core mapping algorithm description: https://docs.google.com/document/d/1BOGMT4n4C0uwI8n-rDSpFHo0JqlQJCn0PYElesdllOI/edit?usp=sharing
+# Core mapping algorithm description: 
+Google doc: https://docs.google.com/document/d/1BOGMT4n4C0uwI8n-rDSpFHo0JqlQJCn0PYElesdllOI/edit?usp=sharing
 
 # Project Objectives
 **Primary**: Help organizations keep-up with dependencies and objectives, by providing visual aid and ability to set-up a governance model.
